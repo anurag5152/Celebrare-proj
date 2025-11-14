@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation Editor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-sidebar">
+            <div class="sidebar-title">Preview section</div>
+            <div class="page-thumbnails" id="thumbnails"></div>
+        </div>
+
+        <div class="main-content">
+            <div class="swiper">
+                <div class="swiper-wrapper" id="swiperWrapper"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+
+        <div class="right-sidebar" id="rightSidebar">
+            <div class="section-title">Edit Text</div>
+            
+            <div class="control-group">
+                <label class="control-label">Text Content</label>
+                <textarea class="text-input" id="textContent" placeholder="Enter your text here..."></textarea>
+            </div>
+
+            <div class="control-group">
+                <label class="control-label">Font Style</label>
+                <select id="fontStyle">
+                    <option value="Charm">Charm</option>
+                    <option value="Arial">Arial</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Times New Roman">Times New Roman</option>
+                    <option value="Courier New">Courier New</option>
+                    <option value="Cursive">Cursive</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label class="control-label">Font Weight</label>
+                <select id="fontWeight">
+                    <option value="normal">Regular</option>
+                    <option value="bold">Bold</option>
+                    <option value="italic">Italic</option>
+                    <option value="bold italic">Bold Italic</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <div class="control-row">
+                    <div class="control-item">
+                        <div class="control-value" id="fontSizeValue">28px</div>
+                        <div class="control-label">Font Size</div>
+                        <input type="range" id="fontSize" min="12" max="72" value="28" style="width: 100%">
+                    </div>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label class="control-label">Color</label>
+                <div class="color-picker-wrapper">
+                    <input type="color" id="textColor" value="#8B4513">
+                    <span id="colorValue">#8B4513</span>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label class="control-label">Text Alignment</label>
+                <div class="control-row">
+                    <button class="icon-button" data-align="left">⬅</button>
+                    <button class="icon-button active" data-align="center">↔</button>
+                    <button class="icon-button" data-align="right">➡</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <div class="control-row">
+                    <div class="control-item">
+                        <div class="control-value" id="lineHeightValue">1.5</div>
+                        <div class="control-label">Line Height</div>
+                        <input type="range" id="lineHeight" min="1" max="3" step="0.1" value="1.5" style="width: 100%">
+                    </div>
+                </div>
+            </div>
+
+            <button class="add-text-button" id="addTextButton">+ Add New Text</button>
+            <button class="delete-button" id="deleteTextButton">Delete Selected Text</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
